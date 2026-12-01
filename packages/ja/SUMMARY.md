@@ -26,6 +26,7 @@
 ## トップ（制作シナリオ一覧画面） <a href="#top" id="top"></a>
 
 * [作家プロフィールの変更](top/profile.md)
+* [団体名義を共同管理する](top/group-name.md)
 * [各種規約への同意](top/term-agreement.md)
 * [売上を受け取る](top/revenue.md)
 * [評価・バッジを確認する](top/heart-badge.md)
