@@ -198,6 +198,20 @@ In addition to setting the timer in the phase editing screen, you also need to e
 
 \\
 
+## About Review and Release
+
+<details id="shitagasarenai">
+
+<summary>I submitted my scenario for review but haven't received a result. Why?</summary>
+
+Check the "Release Management" screen of the scenario.
+
+* **The status is "Unlisted"**: Your submission was not completed. A common cause is forgetting to press the submit button. Open "App Listing Request" again and submit it.
+* **The status is "Review on hold"**: Either (1) we cannot reach you because of a problem with your contact ID or other contact details, or (2) the review is on hold because a problem was reported during test play. If (1) may apply to you, please contact the Editorial Team. In case (2), the review will begin once the problem has been resolved.
+* **The status is "Preparing for Publication"**: The review takes 5 business days for Editor Mode and 7 business days for Code Mode. Saturdays, Sundays, Japanese public holidays, the New Year holidays, and the Obon holidays are not business days. If you think more time than this has passed, please contact the Editorial Team.
+
+</details>
+
 ## Other
 
 <details>
