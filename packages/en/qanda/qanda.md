@@ -198,9 +198,9 @@ In addition to setting the timer in the phase editing screen, you also need to e
 
 \\
 
-## About Review and Release
+## About Review and Release <a href="#review" id="review"></a>
 
-<details id="shitagasarenai">
+<details>
 
 <summary>I submitted my scenario for review but haven't received a result. Why?</summary>
 
