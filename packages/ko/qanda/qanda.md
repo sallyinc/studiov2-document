@@ -221,9 +221,9 @@ Audacity 등의 앱이나 음량 조정이 가능한 사이트를 이용해 음�
 
 </details>
 
-## 심사·릴리스에 관하여
+## 심사·릴리스에 관하여 <a href="#review" id="review"></a>
 
-<details id="shitagasarenai">
+<details>
 
 <summary>심사를 제출했는데 결과가 오지 않는다</summary>
 

@@ -202,11 +202,11 @@ NPC理論上是無限的。
 
 \\
 
-## 關於審核・上架
+## 關於審核・上架 <a href="#review" id="review"></a>
 
 <details>
 
-<summary>提交審核後一直沒有收到結果 <a href="#shitagasarenai" id="shitagasarenai"></a></summary>
+<summary>提交審核後一直沒有收到結果</summary>
 
 請確認該劇本的「上架管理」畫面。
 
