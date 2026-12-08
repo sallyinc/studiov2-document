@@ -19,7 +19,7 @@ The mission set in the character editing screen of Uz Studio will **only be disp
 
 </details>
 
-\\
+\
 
 ## About Phases <a href="#phases" id="phases"></a>
 
@@ -49,7 +49,7 @@ Yes, you can insert images by clicking the icon with six dots next to the dialog
 
 </details>
 
-\\
+\
 
 ## About Text
 
@@ -105,7 +105,7 @@ This is likely caused by an empty text box. Delete the empty text box from the e
 
 </details>
 
-\\
+\
 
 ## About Clues
 
@@ -125,13 +125,13 @@ Use the [Clue Collection](../basic-features/clue.md#hui-shou-tiao-jian-ren-yi) f
 
 </details>
 
-\\
+\
 
 ## About Rooms
 
 No questions have been asked yet.
 
-\\
+\
 
 ## About the Post-Game Discussion Screen
 
@@ -154,7 +154,7 @@ they will not respond when clicked during testing.
 
 </details>
 
-\\
+\
 
 ## About Effects <a href="#bgm-se" id="bgm-se"></a>
 
@@ -184,7 +184,7 @@ To check the actual volume in the app, access Uz Studio via your smartphone, put
 
 </details>
 
-\\
+\
 
 ## About Game Flow
 
@@ -196,7 +196,7 @@ In addition to setting the timer in the phase editing screen, you also need to e
 
 </details>
 
-\\
+\
 
 ## About Review and Release <a href="#review" id="review"></a>
 
