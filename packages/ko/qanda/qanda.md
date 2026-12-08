@@ -223,7 +223,7 @@ Audacity 등의 앱이나 음량 조정이 가능한 사이트를 이용해 음�
 
 ## 심사·릴리스에 관하여
 
-<details>
+<details id="shitagasarenai">
 
 <summary>심사를 제출했는데 결과가 오지 않는다</summary>
 

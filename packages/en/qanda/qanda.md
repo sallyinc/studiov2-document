@@ -200,7 +200,7 @@ In addition to setting the timer in the phase editing screen, you also need to e
 
 ## About Review and Release
 
-<details>
+<details id="shitagasarenai">
 
 <summary>I submitted my scenario for review but haven't received a result. Why?</summary>
 

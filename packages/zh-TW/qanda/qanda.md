@@ -206,7 +206,7 @@ NPC理論上是無限的。
 
 <details>
 
-<summary>提交審核後一直沒有收到結果</summary>
+<summary>提交審核後一直沒有收到結果 <a href="#shitagasarenai" id="shitagasarenai"></a></summary>
 
 請確認該劇本的「上架管理」畫面。
 
